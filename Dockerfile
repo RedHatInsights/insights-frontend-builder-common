@@ -10,7 +10,7 @@
 # To find available tags, visit:
 # https://catalog.redhat.com/software/containers/ubi10/nodejs-22/677d3d3e5fdd0fab2f7ad136
 ARG NODE_BUILD_VERSION=22
-ARG NODE_IMAGE_TAG=10.3-1796773349
+ARG NODE_IMAGE_TAG=10.3-1796906979
 FROM registry.access.redhat.com/ubi10/nodejs-${NODE_BUILD_VERSION}:${NODE_IMAGE_TAG} as builder
 
 USER root
@@ -90,7 +90,7 @@ USER default
 
 
 # Pin runtime content by digest; Renovate tracks updates to the latest tag.
-FROM quay.io/redhat-services-prod/hcm-eng-prod-tenant/caddy-ubi:latest@sha256:c4bc7eb6f5bd580b111461cd105ada12212d9a6a8567790a03891f7c64896e6b
+FROM quay.io/redhat-services-prod/hcm-eng-prod-tenant/caddy-ubi:latest@sha256:c9743067b77f39920738ad16d23166a869fb2bee6bc452fcbd179bc49988d249
 
 COPY LICENSE /licenses/
 
